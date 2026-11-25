@@ -238,12 +238,7 @@ I am currently a Postdoctoral Researcher in the Department of Computer Science a
 
 **Journal Reviewer**
 
-- IEEE Transactions on Industrial Informatics (TII)
-- Distributed and Parallel Databases (DPD)
-- Computing
-- IEEE Network
-- The Journal of Supercomputing
-- World Wide Web: Internet and Web Information Systems (WWWJ)
+- IEEE Transactions on Industrial Informatics (TII), IEEE Network, World Wide Web: Internet and Web Information Systems (WWWJ), Computing, The Journal of Supercomputing, Distributed and Parallel Databases (DPD), Cyber-Physical Energy Systems (CPES)
 
 <h2 id="awards">Awards</h2>
 
