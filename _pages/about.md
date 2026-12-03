@@ -243,7 +243,7 @@ I am currently a Postdoctoral Researcher in the Department of Computer Science a
 <h2 id="awards">Awards</h2>
 
 - **Best Paper Award**, IEEE International Conference on Data Mining (**ICDM**) Workshops, 2026.
-- **Best Special Session Paper Award**, International Conference on Behavioural and Social Computing (**BESC**), 2026.
+<!-- - **Best Special Session Paper Award**, International Conference on Behavioural and Social Computing (**BESC**), 2026. -->
 
 <h2 id="patents">Patents &amp; Software Copyrights</h2>
 
