@@ -105,7 +105,7 @@ I am currently a Postdoctoral Researcher in the Department of Computer Science a
 <div class="pub">
 <div class="pub-title">FOgym: A Bottom-Up Home Energy Management Framework Based on FlexOffers and Multi-Agent Reinforcement Learning.</div>
 <div class="pub-authors">Jiachen Xu, Torben Bach Pedersen, <b>Zhongming Yao</b>, Tianyi Li, Yushuai Li.</div>
-<div class="pub-venue">ACM International Conference on Future and Sustainable Energy Systems (<b>e-Energy</b>), 2026.</div>
+<div class="pub-venue">ACM International Conference on Future and Sustainable Energy Systems (<b>ACM e-Energy</b>), 2026.</div>
 </div>
 
 <div class="pub">
@@ -139,12 +139,6 @@ I am currently a Postdoctoral Researcher in the Department of Computer Science a
 </div>
 
 <div class="pub">
-<div class="pub-title">Towards Heterogeneous Multimodal Sentiment Analysis with ASR Errors via Multi-Granularity Contrastive Coordination.</div>
-<div class="pub-authors">Qi Shen, Junchang Xin, Bingtian Dai, <b>Zhongming Yao</b>, Xinyao Liu, Zhihong Huang, Zhiqiong Wang.</div>
-<div class="pub-venue"><span class="np">[CORE A*, JCR Q1]</span> IEEE Transactions on Multimedia (<b>TMM</b>), 2026.</div>
-</div>
-
-<div class="pub">
 <div class="pub-title">Digital Twin for Multitimescale Economic Dispatch in Cyber-Physical Energy Systems.</div>
 <div class="pub-authors">Jiaqi Tian, Bonan Huang, Tianyi Li, David Wenzhong Gao, <b>Zhongming Yao</b>, Yumeng Song, Yushuai Li.</div>
 <div class="pub-venue"><span class="np">[JCR Q1]</span> IEEE Transactions on Industrial Informatics (<b>TII</b>), 2026.</div>
@@ -160,6 +154,12 @@ I am currently a Postdoctoral Researcher in the Department of Computer Science a
 <div class="pub-title">MiRoCPO: Mutual Information and RoCoF-Aware Constrained Policy Optimization for Robust Load Frequency Control Against Temporal-Coupled Attacks.</div>
 <div class="pub-authors">Wentao Xu, Yushuai Li, <b>Zhongming Yao</b>, Tianyi Li, Zhenghang Song, and Yan Zhang.</div>
 <div class="pub-venue">Cyber-Physical Energy Systems (<b>CPES</b>), 2026.</div>
+</div>
+
+<div class="pub">
+<div class="pub-title">Towards Heterogeneous Multimodal Sentiment Analysis with ASR Errors via Multi-Granularity Contrastive Coordination.</div>
+<div class="pub-authors">Qi Shen, Junchang Xin, Bingtian Dai, <b>Zhongming Yao</b>, Xinyao Liu, Zhihong Huang, Zhiqiong Wang.</div>
+<div class="pub-venue"><span class="np">[CORE A*, JCR Q1]</span> IEEE Transactions on Multimedia (<b>TMM</b>), 2025.</div>
 </div>
 
 <div class="pub">
@@ -238,7 +238,7 @@ I am currently a Postdoctoral Researcher in the Department of Computer Science a
 
 **Journal Reviewer**
 
-- IEEE Transactions on Industrial Informatics (TII), IEEE Network, World Wide Web: Internet and Web Information Systems (WWWJ), Computing, The Journal of Supercomputing, Distributed and Parallel Databases (DPD), Cyber-Physical Energy Systems (CPES)
+- IEEE Transactions on Industrial Informatics (TII), IEEE Network, World Wide Web: Internet and Web Information Systems (WWWJ), Computing, The Journal of Supercomputing, Distributed and Parallel Databases (DPD), Cyber-Physical Energy Systems (CPES), Journal of Modern Power Systems and Clean Energy (MPCE)
 
 <h2 id="awards">Awards</h2>
 
