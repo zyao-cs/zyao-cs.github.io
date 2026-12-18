@@ -20,10 +20,7 @@ I am currently a Postdoctoral Researcher in the Department of Computer Science a
 
 <h2 id="research">Research Interests</h2>
 
-- Machine Learning
-- Blockchain Technology
-- AI for Science
-- Time Series
+My research interests include machine learning, blockchain technology, AI for science, and time series.
 
 
 
@@ -69,7 +66,14 @@ I am currently a Postdoctoral Researcher in the Department of Computer Science a
 .more-patents::-webkit-details-marker { display: none; }
 .patents-more { margin-top: 0; }
 .patents-more li:first-child { margin-top: 0; }
+.pub-tabs { display: flex; flex-wrap: wrap; gap: 0.35em; margin: 0.8em 0 0 1.2em; border-bottom: 1px solid #bdc1c4; }
+.pub-tabs .pub-tab { margin: 0 0 -1px; padding: 0.35em 1.1em; min-width: 4.8em; font-family: inherit; font-size: 0.85em; line-height: 1.5; color: #666; background: #fff; border: 1px solid #bdc1c4; border-radius: 4px 4px 0 0; box-shadow: none; cursor: pointer; }
+.pub-tabs .pub-tab:hover { color: #52adc8; }
+.pub-tabs .pub-tab.active { color: #1a1a1a; font-weight: 700; border-top: 2px solid #52adc8; border-bottom-color: #fff; }
+.pub-tabs + .pub-list { margin-top: 1em; }
 </style>
+
+<div class="pub-tabs" role="tablist" aria-label="Publications by year"></div>
 
 <div class="pub-list" markdown="0">
 
@@ -218,6 +222,49 @@ I am currently a Postdoctoral Researcher in the Department of Computer Science a
 </div>
 
 </div>
+
+<script>
+/* Year tabs for Publications: years are read from the end of each .pub-venue line,
+   so a new paper only needs its venue line; without JavaScript every paper stays visible.
+   Use only block comments here: the compress layout joins all lines into one. */
+(function () {
+  var bar = document.querySelector('.pub-tabs');
+  var list = document.querySelector('.pub-list');
+  if (!bar || !list) return;
+  var pubs = Array.prototype.slice.call(list.querySelectorAll('.pub'));
+  var years = [];
+  pubs.forEach(function (p) {
+    var v = p.querySelector('.pub-venue');
+    var m = v ? v.textContent.match(/((?:19|20)\d{2})\D*$/) : null;
+    var y = m ? m[1] : '';
+    p.setAttribute('data-year', y);
+    if (y && years.indexOf(y) < 0) years.push(y);
+  });
+  if (!years.length) return;
+  years.sort(function (a, b) { return b - a; });
+  var tabs = years.concat(['All']).map(function (y) {
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'pub-tab';
+    b.setAttribute('role', 'tab');
+    b.textContent = y;
+    b.addEventListener('click', function () { show(y); });
+    bar.appendChild(b);
+    return b;
+  });
+  function show(y) {
+    tabs.forEach(function (b) {
+      var on = b.textContent === y;
+      b.classList.toggle('active', on);
+      b.setAttribute('aria-selected', on ? 'true' : 'false');
+    });
+    pubs.forEach(function (p) {
+      p.style.display = (y === 'All' || p.getAttribute('data-year') === y) ? '' : 'none';
+    });
+  }
+  show(years[0]);
+})();
+</script>
 
 
 
