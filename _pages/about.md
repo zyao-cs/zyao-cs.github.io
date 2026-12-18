@@ -20,9 +20,10 @@ I am currently a Postdoctoral Researcher in the Department of Computer Science a
 
 <h2 id="research">Research Interests</h2>
 
-- Spatio-temporal Data Management and Analysis
+- Machine Learning
 - Blockchain Technology
-- Energy Management
+- AI for Science
+- Time Series
 
 
 
